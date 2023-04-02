@@ -1,0 +1,2 @@
+My transaction on zkSync Era
+https://explorer.zksync.io/tx/0x13ca35cb131feb0ca9e260a632cdbe02c0eab311d91c727c4a6617d3a3812ff0
